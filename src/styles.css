@@ -9,7 +9,7 @@
   text-rendering: optimizeLegibility;
 
   --bg: #2e2e2e;
-  --dark: #444444;
+  --dark: #dbdbdb;
   --muted: #968B84;
   --white: #FFFFFF;
   --accent: #408de6;
@@ -86,6 +86,7 @@ select:focus-visible {
   font-size: 25px;
   margin: 0;
   font-weight: 600;
+  color: #dddddd;
   letter-spacing: -0.8px;
 }
 
@@ -710,7 +711,7 @@ select:focus-visible {
 .cook-heading h1 {
   font-family: 'Playfair Display', serif;
   font-size: 43px;
-  color: #4B4143;
+  color: #105b86;
   margin: 9px 0 17px;
 }
 
