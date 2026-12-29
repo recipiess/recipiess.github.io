@@ -8,11 +8,11 @@
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 
-  --cream: #FAF8F4;
-  --dark: #48413F;
+  --bg: #2e2e2e;
+  --dark: #444444;
   --muted: #968B84;
   --white: #FFFFFF;
-  --accent: #B49ACB;
+  --accent: #408de6;
 }
 
 * {
@@ -24,7 +24,7 @@ body {
   min-width: 320px;
   background:
     radial-gradient(#DED8CE 0.7px, transparent 0.7px),
-    var(--cream);
+    var(--bg);
 
   background-size: 19px 19px;
 }
@@ -42,7 +42,7 @@ button {
 button:focus-visible,
 input:focus-visible,
 select:focus-visible {
-  outline: 3px solid #B49ACB;
+  outline: 3px solid #6ea9ec;
   outline-offset: 3px;
 }
 
@@ -75,8 +75,8 @@ select:focus-visible {
   height: 52px;
   display: grid;
   place-items: center;
-  background: #E8DDF1;
-  color: #766184;
+  background: #b8d5f0;
+  color: #176786;
   border-radius: 17px;
   transform: rotate(-5deg);
 }
@@ -109,13 +109,13 @@ select:focus-visible {
   height: 43px;
   display: grid;
   place-items: center;
-  color: #9B748D;
+  color: #4f83b4;
 }
 
 .random-button {
   border: none;
-  background: #E8DDF1;
-  color: #675474;
+  background: #dde6f1;
+  color: #2672a5;
   border-radius: 12px;
   padding: 13px 17px;
   display: flex;
@@ -135,7 +135,7 @@ select:focus-visible {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 2.2px;
-  color: #AA8FAE;
+  color: #5cc3ff;
 }
 
 .intro h2 {
@@ -145,11 +145,11 @@ select:focus-visible {
   font-weight: 500;
   letter-spacing: -2px;
   margin: 16px 0;
-  color: #49413E;
+  color: #ffffff;
 }
 
 .intro h2 span {
-  color: #B394BB;
+  color: #3baeff;
 }
 
 .intro p {
@@ -190,13 +190,13 @@ select:focus-visible {
 }
 
 .search-box input::placeholder {
-  color: #B0A7A0;
+  color: #a0a9b0;
 }
 
 .search-box button {
   background: none;
   border: none;
-  color: #A49A92;
+  color: #3d3c3b;
   display: grid;
   place-items: center;
 }
@@ -242,13 +242,13 @@ select:focus-visible {
 
 .category:hover {
   border-color: #CBB7D7;
-  color: #8C729A;
+  color: #72a1cc;
 }
 
 .category.active {
-  background: #E8DDF1;
+  background: #dde9f1;
   border-color: #E8DDF1;
-  color: #6D5779;
+  color: #3285f1;
   font-weight: 700;
 }
 
@@ -259,7 +259,7 @@ select:focus-visible {
   align-items: center;
   justify-content: space-between;
   margin-bottom: 27px;
-  color: #A68BB1;
+  color: #8b9fb1;
 }
 
 .results-heading h3 {
@@ -609,7 +609,7 @@ select:focus-visible {
   border-radius: 20px;
   padding: 65px 20px;
   text-align: center;
-  color: #A38CAB;
+  color: #8c9dab;
 }
 
 .empty-state h3 {
@@ -624,7 +624,7 @@ select:focus-visible {
 
 .empty-state button {
   background: #E8DDF1;
-  color: #675474;
+  color: #5680af;
   border: none;
   border-radius: 10px;
   padding: 12px 20px;
@@ -679,7 +679,7 @@ select:focus-visible {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: #A28DAF;
+  color: #449bdd;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.5px;
@@ -704,7 +704,7 @@ select:focus-visible {
   font-size: 10px;
   letter-spacing: 2px;
   font-weight: 700;
-  color: #AC91B5;
+  color: #54a1e0;
 }
 
 .cook-heading h1 {
@@ -730,14 +730,14 @@ select:focus-visible {
 .cook-progress {
   height: 7px;
   border-radius: 20px;
-  background: #E9E0E8;
+  background: #e0e6e9;
   overflow: hidden;
 }
 
 .cook-progress-fill {
   height: 100%;
   border-radius: 20px;
-  background: #B59ABF;
+  background: #9aadbf;
   transition: width 0.3s ease;
 }
 
@@ -754,7 +754,7 @@ select:focus-visible {
 .big-step-number {
   font-family: 'Playfair Display', serif;
   font-size: 55px;
-  color: #D7C6DC;
+  color: #94bfdb;
 }
 
 .cook-step p {
@@ -797,7 +797,7 @@ select:focus-visible {
 }
 
 .next-step {
-  background: #B49ABB;
+  background: #9aa9bb;
   color: white;
 }
 
