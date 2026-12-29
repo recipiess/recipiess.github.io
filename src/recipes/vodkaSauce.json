@@ -1,0 +1,35 @@
+{
+    "id": "vodka-sauce",
+    "title": "Vodka Sauce",
+    "dish": "dinner",
+    "time": 120,
+    "servings": 6,
+    "description": "A rich, comforting vodka sauce for pasta.",
+    "colour": "strawberry",
+    "ingredients": [
+        "olive oil",
+        "1 shallot, finely chopped",
+        "3 garlic cloves, diced",
+        "2 tbsp tomato paste",
+        "Salt and pepper",
+        "Cayenne pepper",
+        "Red pepper flakes",
+        "Smoked paprika",
+        "Italian mixed herbs",
+        "20ml vodka",
+        "250ml double cream",
+        "500g tomato passata",
+        "Pasta",
+        "Parmesan cheese, grated"
+    ],
+    "instructions": [
+        "Heat olive oil in a pan over medium heat.",
+        "Add the chopped shallot and garlic, and sauté until softened.",
+        "Add the tomato paste and cook until deep red.",
+        "Seaon",
+        "Pour in the vodka and cook for a few minutes until reduced slightly.",
+        "Add the tomato passata and simmer for 15-20 minutes.",
+        "Stir in the double cream and cook for another 5 minutes.",
+        "Serve the sauce over pasta and grate Parmesan over the top."
+    ]
+}
