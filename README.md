@@ -1,4 +1,4 @@
-# 🍓 The Little Cookbook
+# The Little Cookbook
 
 *A personal collection of things worth cooking.*
 
@@ -8,7 +8,7 @@ The website features a physical recipe binder aesthetic, with monochromatic past
 
 ---
 
-## ✨ Features
+## Features
 
 - 🎨 **Pastel rainbow design** – Each recipe has its own colour theme.
 - 📖 **Recipe cards** – Binder-style cards with ingredients and instructions.
@@ -24,7 +24,7 @@ The website features a physical recipe binder aesthetic, with monochromatic past
 
 ---
 
-## 🛠️ Technology
+## Technology
 
 - React
 - Vite
@@ -36,7 +36,7 @@ The website features a physical recipe binder aesthetic, with monochromatic past
 
 ---
 
-## 🚀 Getting started
+## Getting started
 
 ### Prerequisites
 
@@ -123,7 +123,7 @@ pastel-pantry/
 
 ---
 
-# 🍝 Creating a recipe
+## Creating a recipe
 
 Every recipe is stored as an individual JSON file.
 
@@ -205,7 +205,7 @@ src/recipes/chicken-pie.json
 
 ---
 
-# 🌈 Available colours
+## Available colours
 
 Each recipe card has one monochromatic pastel theme.
 
@@ -235,7 +235,7 @@ Choose a colour by setting the `colour` property in your JSON file.
 }
 ```
 
-# Adding another colour theme
+## Adding another colour theme
 
 To add another colour theme, update the `colourThemes` object in:
 
@@ -260,11 +260,11 @@ You can then use `"coral"` in your recipe JSON files.
 
 ---
 
-# Available dish types
+## Available dish types
 
 The `dish` property determines which category a recipe belongs to.
 
-### Supported categories
+## Supported categories
 
 | Dish value | Display name |
 |---|---|
@@ -274,7 +274,7 @@ The `dish` property determines which category a recipe belongs to.
 | `dessert` | Dessert |
 | `snack` | Snack |
 
-### Example
+## Example
 
 ```json
 {
@@ -283,7 +283,7 @@ The `dish` property determines which category a recipe belongs to.
 }
 ```
 
-### Adding another dish type
+## Adding another dish type
 
 To introduce another category, such as `drinks`, update the categories array in:
 
@@ -342,7 +342,7 @@ Category filters can be combined with search and sorting.
 
 ---
 
-#  Favourites
+## Favourites
 
 Recipes can be added to favourites using the heart icon.
 
@@ -352,7 +352,7 @@ Favourites are currently stored locally rather than synchronised between devices
 
 ---
 
-#  Cook mode
+## Cook mode
 
 Each recipe has a Cook This Recipe button.
 
@@ -367,7 +367,7 @@ Cook mode provides:
 
 ---
 
-# GitHub Pages deployment
+## GitHub Pages deployment
 
 The website can be hosted for free using GitHub Pages.
 
