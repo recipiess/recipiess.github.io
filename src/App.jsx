@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 
 import RecipeCard from "./Components/RecipeCard";
-import CookMode from "./components/CookMode";
+import CookMode from "./Components/CookMode";
 
 // Automatically import every JSON file in recipes/
 const recipeFiles = import.meta.glob(
