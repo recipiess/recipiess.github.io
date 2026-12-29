@@ -1,0 +1,28 @@
+{
+    "id": "bechamel",
+    "title": "Bechamel",
+    "dish": "sauce",
+    "time": 20,
+    "servings": 1,
+    "description": "A rich, simple roux-based sauce.",
+    "colour": "butter",
+    "ingredients": [
+        "50g butter",
+        "50g plain flour",
+        "500ml milk",
+        "garlic",
+        "salt",
+        "pepper",
+        "bay leaves"
+        
+    ],
+    "instructions": [
+        "Crush the garlic and add it to the milk along with the bay leaves.",
+        "Heat the milk until just below boiling, then remove from heat and let it infuse for a few minutes.",
+        "Melt the butter in a saucepan over medium heat.",
+        "Add the flour and cook for 1-2 minutes, stirring constantly to create the roux.",
+        "Gradually whisk in the milk, ensuring there are no lumps.",
+        "Cook until the sauce thickens, stirring frequently.",
+        "Season with salt, pepper, and a pinch of nutmeg."
+    ]
+}

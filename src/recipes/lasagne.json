@@ -1,0 +1,30 @@
+{
+    "id": "lasagne",
+    "title": "Lasagne",
+    "dish": "dinner",
+    "time": 120,
+    "servings": 6,
+    "description": "A rich, comforting homemade lasagne.",
+    "colour": "strawberry",
+    "ingredients": [
+        "olive oil",
+        "750g minced beef",
+        "90g prosciutto",
+        "800g tomato passata",
+        "200ml beef stock",
+        "nutmeg",
+        "300g lasagne sheets",
+        "bechamel",
+        "125g mozzarella"
+    ],
+    "instructions": [
+        "To make the meat sauce, heat olive oil in a pan and cook the minced beef until browned.",
+        "Add chopped prosciutto and cook for a few minutes.",
+        "Pour in the tomato passata and beef stock. Add a dash of nutmeg and season.",
+        "Bring the sauce to a boil then simmer for 30 minutes.",
+        "Preheat the oven to 180°C/160°C fan.",
+        "Layer lasagne sheets, meat sauce, and bechamel in a baking dish.",
+        "Repeat layers and finish with mozzarella on top.",
+        "Bake for 30-40 minutes until golden and bubbly."
+    ]
+}
