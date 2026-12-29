@@ -10,8 +10,8 @@ import {
   ArrowUpDown
 } from "lucide-react";
 
-import RecipeCard from "./Components/RecipeCard";
-import CookMode from "./Components/CookMode";
+import RecipeCard from "./components/RecipeCard";
+import CookMode from "./components/CookMode";
 
 // Automatically import every JSON file in recipes/
 const recipeFiles = import.meta.glob(
