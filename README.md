@@ -10,17 +10,17 @@ The website features a physical recipe binder aesthetic, with monochromatic past
 
 ## Features
 
-- 🎨 **Pastel rainbow design** – Each recipe has its own colour theme.
-- 📖 **Recipe cards** – Binder-style cards with ingredients and instructions.
-- 🔎 **Search** – Search by recipe name, dish type, description or ingredient.
-- 🗂️ **Categories** – Filter recipes by dish type.
-- ↕️ **Sorting** – Alphabetical, quickest first or longest first.
-- ❤️ **Favourites** – Save favourite recipes using LocalStorage.
-- 👩‍🍳 **Cook mode** – Full-screen, step-by-step cooking instructions.
-- ☑️ **Ingredient checklist** – Tick off ingredients as you prepare.
-- 🎲 **Surprise me** – Randomly select a recipe.
-- 📱 **Responsive design** – Works on desktop, tablet and mobile.
-- 📂 **JSON-powered** – Add recipes without changing the application code.
+- **Pastel rainbow design** – Each recipe has its own colour theme.
+- **Recipe cards** – Binder-style cards with ingredients and instructions.
+- **Search** – Search by recipe name, dish type, description or ingredient.
+- **Categories** – Filter recipes by dish type.
+- **Sorting** – Alphabetical, quickest first or longest first.
+- **Favourites** – Save favourite recipes using LocalStorage.
+- **Cook mode** – Full-screen, step-by-step cooking instructions.
+- **Ingredient checklist** – Tick off ingredients as you prepare.
+- **Surprise me** – Randomly select a recipe.
+- **Responsive design** – Works on desktop, tablet and mobile.
+- **JSON-powered** – Add recipes without changing the application code.
 
 ---
 
@@ -46,56 +46,10 @@ You will need:
 - npm
 - Git
 
-### Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/YOUR_USERNAME/pastel-pantry.git
-```
-
-Navigate into the project:
-
-```bash
-cd pastel-pantry
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-The website will be available at the local URL provided by Vite, usually:
-
-```text
-http://localhost:5173
-```
-
-### Build for production
-
-```bash
-npm run build
-```
-
-Preview the production build:
-
-```bash
-npm run preview
-```
-
----
-
 ## 📁 Project structure
 
 ```text
-pastel-pantry/
+recipiess.github.io/
 │
 ├── src/
 │   ├── components/
