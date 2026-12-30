@@ -1,0 +1,38 @@
+{
+    "id": "tiramisu",
+    "title": "Tiramisu",
+    "dish": "dessert",
+    "time": 90,
+    "servings": 12,
+    "description": "A classic Italian dessert with layers of coffee-soaked ladyfingers and mascarpone cream.",
+    "colour": "peach",
+    "ingredients": [
+        "240ml espresso",
+        "cognac",
+        "40+ lady fingers",
+        "450g mascarpone",
+        "rum",
+        "4 eggs, separated",
+        "100g caster sugar",
+        "480ml heavy cream",
+        "vanilla extract",
+        "pinch of salt",
+        "Cocoa powder, for dusting"
+    ],
+    "instructions": [
+        "Prepare the espresso and let it cool. Add a splash of cognac to the espresso.",
+        "In a large bowl, mix the mascarpone and rum and set aside.",
+        "Using a double boiler, whisk the egg yolks and half the sugar until pale and creamy.",
+        "Fold the egg yolk mixture into the mascarpone mixture.",
+        "whip the heavy cream with vanilla extract and a pinch of salt until medium peaks form.",
+        "Gently fold everything together until smooth and creamy.",
+        "Whisk the egg whites and salt until stiff peaks form, increase the speed and slowly add the remaining sugar.",
+        "Gently fold the egg whites into the mascarpone mixture.",
+        "Dip the ladyfingers into the espresso mixture and layer them in a dish.",
+        "Spread half of the mascarpone mixture over the ladyfingers.",
+        "Repeat the layers with the remaining ladyfingers and mascarpone mixture.",
+        "Leave to chill for 45 minutes, then dust with cocoa powder.",
+        "Leave to chill for at least 3 hours or overnight before serving."
+
+    ]
+}

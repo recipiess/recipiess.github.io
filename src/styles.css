@@ -328,8 +328,8 @@ select:focus-visible {
 }
 
 .binder-ring {
-  width: 39px;
-  height: 17px;
+  width: 20px;
+  height: 20px;
   border: 3px solid #B6AFA7;
   border-radius: 50%;
   background: linear-gradient(
@@ -344,16 +344,6 @@ select:focus-visible {
   position: relative;
 }
 
-.binder-ring span {
-  position: absolute;
-  left: 50%;
-  top: -3px;
-  bottom: -3px;
-  width: 3px;
-  background: #A59D95;
-  transform: translateX(-50%);
-  border-radius: 4px;
-}
 
 /* CARD CONTENT */
 
@@ -887,8 +877,8 @@ select:focus-visible {
   }
 
   .binder-ring {
-    width: 32px;
-    height: 14px;
+    width: 24px;
+    height: 24px;
   }
 
   .card-content {

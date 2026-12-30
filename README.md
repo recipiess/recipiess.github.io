@@ -46,7 +46,7 @@ You will need:
 - npm
 - Git
 
-## 📁 Project structure
+## Project structure
 
 ```text
 recipiess.github.io/
@@ -173,19 +173,19 @@ Choose a colour by setting the `colour` property in your JSON file.
 |---|---|---|
 | `strawberry` | 🌸 Strawberry | Soft pastel pink |
 | `peach` | 🍑 Peach | Warm pastel peach |
-| `butter` | 🧈 Butter | Soft buttery yellow |
+| `lemon` | 🧈 lemon | Soft lemony yellow |
 | `mint` | 🌿 Mint | Fresh pastel green |
 | `sky` | ☁️ Sky | Light pastel blue |
 | `lilac` | 💜 Lilac | Soft lavender purple |
 | `rose` | 🌷 Rose | Dusty pastel pink |
-| `sage` | 🍃 Sage | Muted pastel green |
+| `apple` | 🍃 apple | Muted pastel green |
 
 ### Colour example
 
 ```json
 {
   "title": "Lemon Cake",
-  "colour": "butter"
+  "colour": "lemon"
 }
 ```
 

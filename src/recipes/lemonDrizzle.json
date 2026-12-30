@@ -1,0 +1,28 @@
+{
+    "id": "lemon-drizzle",
+    "title": "Lemon Drizzle Cake",
+    "dish": "dessert",
+    "time": 60,
+    "servings": 8,
+    "description": "A moist and tangy lemon drizzle cake with a sweet glaze.",
+    "colour": "lemon",
+    "ingredients": [
+        "250g unsalted butter, softened",
+        "250g caster sugar",
+        "4 eggs",
+        "250g self-raising flour",
+        "3 lemons",
+        "100g icing sugar"
+    ],
+    "instructions": [
+        "Preheat the oven to 180°C/160°C fan and grease a loaf tin.",
+        "In a large bowl, cream together the butter and sugar until light and fluffy.",
+        "Beat in the eggs one at a time, then fold in the flour.",
+        "Add the lemon zest, juice, and milk, mixing until well combined.",
+        "Pour the batter into the prepared loaf tin and smooth the top.",
+        "Bake for 45-50 minutes or until a skewer inserted into the center comes out clean.",
+        "While the cake is baking, mix together the icing sugar and lemon juice to make the glaze.",
+        "Once the cake is done, remove it from the oven and let it cool slightly before drizzling with the glaze.",
+        "Allow the cake to cool completely before slicing and serving."
+    ]
+}

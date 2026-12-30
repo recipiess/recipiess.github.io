@@ -1,0 +1,26 @@
+{
+    "id": "apple-crumble",
+    "title": "Apple Crumble",
+    "dish": "dessert",
+    "time": 60,
+    "servings": "9-12",
+    "description": "A warm and comforting dessert with sweet apples and a crunchy crumble topping.",
+    "colour": "apple",
+    "ingredients": [
+        "6 bramley apples",
+        "30g caster sugar",
+        "dash of ground cinnamon",
+        "dash of ground nutmeg",
+        "175g all-purpose flour",
+        "110g brown sugar",
+        "110g butter"
+    ],
+    "instructions": [
+        "Preheat the oven to 175°C.",
+        "Layer the apples in a dish and sprinkle with sugar, cinnamon and nutmeg.",
+        "In a separate bowl, combine the flour and brown sugar. Add the cold cubed buttermix.",
+        "Sprinkle the crumble topping evenly over the apples in the baking dish. Smooth with a fork",
+        "Bake in the preheated oven for 35-45 minutes, or until the topping is golden brown and the apples are tender.",
+        "Remove from the oven and let it cool slightly before serving. Serve warm with ice cream or whipped cream if desired."
+    ]
+}

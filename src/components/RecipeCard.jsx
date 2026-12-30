@@ -25,7 +25,7 @@ const colourThemes = {
     border: "#EBCBB5"
   },
 
-  butter: {
+  lemon: {
     background: "#F6EDC9",
     dark: "#71603C",
     accent: "#EADD9D",
@@ -60,11 +60,11 @@ const colourThemes = {
     border: "#E7C8DF"
   },
 
-  sage: {
-    background: "#E0E5D2",
-    dark: "#5B6748",
-    accent: "#C7D1B3",
-    border: "#D0D9BE"
+  apple: {
+    background: "#d1e8b7",
+    dark: "#4f7229",
+    accent: "#acce8a",
+    border: "#acd675"
   }
 };
 

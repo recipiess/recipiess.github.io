@@ -1,0 +1,47 @@
+{
+    "id": "tikkaMasala",
+    "title": "Tikka Masala",
+    "dish": "dinner",
+    "time": 120,
+    "servings": 8,
+    "description": "A rich, comforting homemade tikka masala.",
+    "colour": "peach",
+    "ingredients": [
+        "1 tsp kashmiri red chili powder",
+        "1 tsp garam masala",
+        "1 tsp coriander powder",
+        "1/4 tsp turmeric",
+        "1/2 tsp cumin",
+        "1/2 tsp salt",
+        "lemon juice",
+        "ginger paste",
+        "garlic paste",
+        "kasuri methi",
+        "120ml yogurt",
+        "700g chicken diced",
+        "oil",
+        "onion",
+        "chillis",
+        "ginger paste",
+        "garlic paste",
+        "1 tsp kashmiri red chili powder",
+        "2 tsp garam masala",
+        "1 tsp coriander powder",
+        "1 1/2 tsp cumin",
+        "450g tomatoes",
+        "240ml hot water",
+        "240ml cream"        
+
+    ],
+    "instructions": [
+        "Mix the chicken with yogurt, lemon juice, ginger paste, garlic paste, and spices. Marinate for at least 1 hour.",
+        "Heat oil in a pan and sauté onions, chillis, ginger paste, and garlic paste until golden brown.",
+        "Add the remaining spices and cook for a minute.",
+        "Add tomatoes and cook until they break down.",
+        "Add hot water and bring to a simmer.",
+        "Simmer for a few minutes to allow the flavors to meld.",
+        "Fry the chicken until it is lightly browned on all sides.",
+        "Add the chicken and cook until done.",
+        "Stir in cream and kasuri methi, and cook for a few more minutes before serving."
+    ]
+}

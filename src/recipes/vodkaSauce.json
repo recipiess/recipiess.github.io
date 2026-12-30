@@ -2,10 +2,10 @@
     "id": "vodka-sauce",
     "title": "Vodka Sauce",
     "dish": "dinner",
-    "time": 120,
+    "time": 40,
     "servings": 6,
     "description": "A rich, comforting vodka sauce for pasta.",
-    "colour": "strawberry",
+    "colour": "peach",
     "ingredients": [
         "olive oil",
         "1 shallot, finely chopped",
