@@ -2,8 +2,15 @@
     "id": "tiramisu",
     "title": "Tiramisu",
     "dish": "dessert",
-    "time": 90,
+    "time": 260,
     "servings": 12,
+    "prepTime": 45,
+    "difficulty": "Intermediate",
+    "tags": [
+        "Vegetarian",
+        "Make ahead"
+    ],
+    "added": "2026-12-14",
     "description": "A classic Italian dessert with layers of coffee-soaked ladyfingers and mascarpone cream.",
     "colour": "peach",
     "ingredients": [
@@ -33,6 +40,6 @@
         "Repeat the layers with the remaining ladyfingers and mascarpone mixture.",
         "Leave to chill for 45 minutes, then dust with cocoa powder.",
         "Leave to chill for at least 3 hours or overnight before serving."
-
-    ]
+    ],
+    "source": "https://sallysbakingaddiction.com/tiramisu/"
 }

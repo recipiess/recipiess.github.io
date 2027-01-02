@@ -1,0 +1,35 @@
+{
+    "id": "french-toast",
+    "title": "French Toast",
+    "dish": "breakfast",
+    "time": 10,
+    "servings": 1,
+    "prepTime": 5,
+    "difficulty": "Easy",
+    "tags": [
+        "Vegetarian",
+        "Quick"
+    ],
+    "added": "2026-11-02",
+    "description": "A classic french toast.",
+    "colour": "sky",
+    "ingredients": [
+        "2-3 slices of bread",
+        "1 egg",
+        "25ml milk",
+        "1 tsp sugar",
+        "1 tsp cinnamon",
+        "Butter",
+        "oil",
+        "Vanilla extract",
+        "Honey for serving"
+    ],
+    "instructions": [
+        "In a bowl, whisk together the egg, milk, sugar, cinnamon, and a few drops of vanilla extract.",
+        "Heat a pan over medium heat and add butter and a little oil.",
+        "Dip each slice of bread into the egg mixture, ensuring both sides are coated.",
+        "Place the coated bread slices in the pan and cook until golden brown on both sides.",
+        "Serve the french toast with honey drizzled on top."
+    ],
+    "source": "me"
+}

@@ -4,6 +4,14 @@
     "dish": "dessert",
     "time": 60,
     "servings": 8,
+    "prepTime": 15,
+    "difficulty": "Easy",
+    "tags": [
+        "Vegetarian",
+        "Baking",
+        "Make ahead"
+    ],
+    "added": "2026-11-18",
     "description": "A moist and tangy lemon drizzle cake with a sweet glaze.",
     "colour": "lemon",
     "ingredients": [
@@ -11,6 +19,7 @@
         "250g caster sugar",
         "4 eggs",
         "250g self-raising flour",
+        "2 tbsp milk",
         "3 lemons",
         "100g icing sugar"
     ],
@@ -24,5 +33,6 @@
         "While the cake is baking, mix together the icing sugar and lemon juice to make the glaze.",
         "Once the cake is done, remove it from the oven and let it cool slightly before drizzling with the glaze.",
         "Allow the cake to cool completely before slicing and serving."
-    ]
+    ],
+    "source": "https://www.tamingtwins.com/lemon-drizzle-cake-recipe/"
 }

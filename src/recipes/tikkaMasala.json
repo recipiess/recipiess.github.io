@@ -4,6 +4,14 @@
     "dish": "dinner",
     "time": 120,
     "servings": 8,
+    "prepTime": 60,
+    "difficulty": "Intermediate",
+    "tags": [
+        "Family favourite",
+        "Make ahead",
+        "Spicy"
+    ],
+    "added": "2026-12-02",
     "description": "A rich, comforting homemade tikka masala.",
     "colour": "peach",
     "ingredients": [
@@ -43,5 +51,6 @@
         "Fry the chicken until it is lightly browned on all sides.",
         "Add the chicken and cook until done.",
         "Stir in cream and kasuri methi, and cook for a few more minutes before serving."
-    ]
+    ],
+    "source": "https://www.indianhealthyrecipes.com/chicken-tikka-masala/"
 }

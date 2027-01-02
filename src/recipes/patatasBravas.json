@@ -1,0 +1,38 @@
+{
+    "id": "patatas-bravas",
+    "title": "Patatas Bravas",
+    "dish": "dinner",
+    "time": 45,
+    "servings": 6,
+    "prepTime": 15,
+    "difficulty": "Intermediate",
+    "tags": [
+        "Family favourite",
+        "Vegetarian"
+    ],
+    "added": "2026-09-20",
+    "description": "A classic Spanish tapas dish of crispy potatoes with a spicy tomato sauce.",
+    "colour": "strawberry",
+    "ingredients": [
+        "olive oil",
+        "1kg potatoes",
+        "olive oil",
+        "1 onion",
+        "3 garlic cloves",
+        "1 tsp smoked paprika",
+        "1 tsp cayenne pepper",
+        "tomato paste",
+        "salt, pepper & mixed herbs",
+        "chicken or vegetable stock"
+    ],
+    "instructions": [
+        "Peel and cut the potatoes into bite-sized chunks.",
+        "Parboil the potatoes for 20 minutes until slightly tender.",
+        "Toss the potatoes in olive oil, thyme, rosemary, salt, and pepper, then roast for 30-40 minutes until crispy.",
+        "Meanwhile, heat olive oil in a pan and sauté the chopped onion and garlic until soft.",
+        "Add smoked paprika and cayenne pepper, then stir in the tomato paste.",
+        "Add the stock then simmer the sauce for 15-20 minutes until thickened. Season with salt and pepper.",
+        "Serve the roasted potatoes with the spicy tomato sauce and garnish with garlic allioli."
+    ],
+    "source": "https://www.seriouseats.com/patatas-bravas-tapas-recipe"
+}

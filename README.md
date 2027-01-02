@@ -1,4 +1,4 @@
-# The Little Cookbook
+# My little Cookbook
 
 *A personal collection of things worth cooking.*
 
@@ -12,14 +12,20 @@ The website features a physical recipe binder aesthetic, with monochromatic past
 
 - **Pastel rainbow design** – Each recipe has its own colour theme.
 - **Recipe cards** – Binder-style cards with ingredients and instructions.
-- **Search** – Search by recipe name, dish type, description or ingredient.
+- **Search** – Search by recipe name, dish type, tags, difficulty, description or ingredient.
 - **Categories** – Filter recipes by dish type.
-- **Sorting** – Alphabetical, quickest first or longest first.
+- **Tags** – Filter by dietary needs and useful features.
+- **Sorting** – Alphabetical, quickest, longest or recently added.
 - **Favourites** – Save favourite recipes using LocalStorage.
-- **Cook mode** – Full-screen, step-by-step cooking instructions.
-- **Ingredient checklist** – Tick off ingredients as you prepare.
+- **Shareable filters** – Search and filter state is saved in the page URL.
+- **Cook mode** – Accessible, full-screen, step-by-step cooking instructions with an ingredient preflight.
+- **Cooking timers** – Start timers directly from steps that specify a duration.
+- **Screen wake lock** – Optionally keep a supported phone or tablet screen awake while cooking.
+- **Ingredient checklist** – Tick off ingredients as you prepare; progress is restored on your next visit.
+- **Serving adjustments** – Scale ingredient quantities up or down.
 - **Surprise me** – Randomly select a recipe.
-- **Responsive design** – Works on desktop, tablet and mobile.
+- **Accessible controls** – Keyboard navigation, semantic controls, focus-managed dialogs and reduced-motion support.
+- **Responsive design** – Works on desktop, tablet and mobile, with print-friendly recipe cards.
 - **JSON-powered** – Add recipes without changing the application code.
 
 ---
@@ -53,7 +59,6 @@ recipiess.github.io/
 │
 ├── src/
 │   ├── components/
-│   │   ├── Header.jsx
 │   │   ├── RecipeCard.jsx
 │   │   └── CookMode.jsx
 │   │
@@ -108,6 +113,10 @@ src/recipes/chicken-pie.json
   "dish": "dinner",
   "time": 75,
   "servings": 4,
+  "prepTime": 20,
+  "difficulty": "Intermediate",
+  "tags": ["Family favourite", "Make ahead"],
+  "added": "2027-01-01",
   "description": "A comforting homemade chicken pie.",
   "colour": "peach",
   "ingredients": [
@@ -143,6 +152,10 @@ src/recipes/chicken-pie.json
 | `dish` | String | Yes | Dish category |
 | `time` | Number | Yes | Total cooking time in minutes |
 | `servings` | Number | Yes | Number of people served |
+| `prepTime` | Number | No | Preparation time in minutes |
+| `difficulty` | String | No | Short difficulty label such as Easy or Intermediate |
+| `tags` | Array | No | Searchable recipe and dietary tags |
+| `added` | String | No | ISO date used by the Recently added sort |
 | `description` | String | No | Short recipe description |
 | `colour` | String | Yes | Recipe card colour theme |
 | `ingredients` | Array | Yes | List of ingredients |
@@ -156,6 +169,8 @@ src/recipes/chicken-pie.json
 - Ingredients must be an array of strings.
 - Instructions must be an array of strings.
 - Dish types and colour names must use the supported values below.
+- Optional `tags` must be an array of strings.
+- `added` should use `YYYY-MM-DD` format.
 
 ---
 
@@ -173,12 +188,12 @@ Choose a colour by setting the `colour` property in your JSON file.
 |---|---|---|
 | `strawberry` | 🌸 Strawberry | Soft pastel pink |
 | `peach` | 🍑 Peach | Warm pastel peach |
-| `lemon` | 🧈 lemon | Soft lemony yellow |
+| `lemon` | 🍋 Lemon | Soft lemony yellow |
 | `mint` | 🌿 Mint | Fresh pastel green |
-| `sky` | ☁️ Sky | Light pastel blue |
+| `sky` | 🩵 Sky | Light pastel blue |
 | `lilac` | 💜 Lilac | Soft lavender purple |
 | `rose` | 🌷 Rose | Dusty pastel pink |
-| `apple` | 🍃 apple | Muted pastel green |
+| `apple` | 🍏 Apple | Muted pastel green |
 
 ### Colour example
 
@@ -226,7 +241,8 @@ The `dish` property determines which category a recipe belongs to.
 | `lunch` | Lunch |
 | `dinner` | Dinner |
 | `dessert` | Dessert |
-| `snack` | Snack |
+| `baking` | Baking |
+| `sauce` | Sauce |
 
 ## Example
 
@@ -254,7 +270,8 @@ const categories = [
   "lunch",
   "dinner",
   "dessert",
-  "snack"
+  "baking",
+  "sauce"
 ];
 ```
 
@@ -267,7 +284,7 @@ const categories = [
   "lunch",
   "dinner",
   "dessert",
-  "snack",
+  "baking",
   "drinks"
 ];
 ```
@@ -394,7 +411,7 @@ Potential future improvements:
 - [ ] Recipe images.
 - [ ] Recipe collections and tags.
 - [ ] Print-friendly recipe cards.
-- [ ] Dark mode.
+- [ ] multiple themes.
 - [ ] Add and edit recipes through the website.
 - [ ] Preparation time and cooking time as separate fields.
 - [ ] Difficulty ratings.

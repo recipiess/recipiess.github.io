@@ -1,0 +1,25 @@
+{
+    "id": "allioli",
+    "title": "Garlic Allioli",
+    "dish": "sauce",
+    "time": 10,
+    "servings": 4,
+    "prepTime": 10,
+    "difficulty": "Easy",
+    "tags": [
+        "Vegetarian"
+    ],
+    "ingredients": [
+        "4 garlic cloves",
+        "120ml mayonnaise",
+        "1 tsp lemon juice",
+        "olive oil",
+        "Salt to taste"
+    ],
+    "instructions": [
+        "Crush the garlic cloves into a paste.",
+        "In a bowl, whisk together the mayonnaise and lemon juice.",
+        "Grind the garlic into a paste using a pestle and mortar.",
+        "Stir in the garlic paste and season with salt to taste."
+    ]
+}

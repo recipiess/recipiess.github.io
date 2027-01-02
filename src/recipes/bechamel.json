@@ -4,6 +4,14 @@
     "dish": "sauce",
     "time": 20,
     "servings": 1,
+    "prepTime": 5,
+    "difficulty": "Easy",
+    "tags": [
+        "Vegetarian",
+        "Quick",
+        "Sauce"
+    ],
+    "added": "2026-10-15",
     "description": "A rich, simple roux-based sauce.",
     "colour": "lemon",
     "ingredients": [
@@ -24,5 +32,6 @@
         "Gradually whisk in the milk, ensuring there are no lumps.",
         "Cook until the sauce thickens, stirring frequently.",
         "Season with salt, pepper, and a pinch of nutmeg."
-    ]
+    ],
+    "source": "me"
 }

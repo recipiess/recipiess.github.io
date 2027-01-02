@@ -4,6 +4,14 @@
     "dish": "dinner",
     "time": 40,
     "servings": 6,
+    "prepTime": 10,
+    "difficulty": "Easy",
+    "tags": [
+        "Vegetarian",
+        "Quick",
+        "Sauce"
+    ],
+    "added": "2026-12-26",
     "description": "A rich, comforting vodka sauce for pasta.",
     "colour": "peach",
     "ingredients": [
@@ -26,10 +34,11 @@
         "Heat olive oil in a pan over medium heat.",
         "Add the chopped shallot and garlic, and sauté until softened.",
         "Add the tomato paste and cook until deep red.",
-        "Seaon",
+        "Season to taste.",
         "Pour in the vodka and cook for a few minutes until reduced slightly.",
         "Add the tomato passata and simmer for 15-20 minutes.",
         "Stir in the double cream and cook for another 5 minutes.",
         "Serve the sauce over pasta and grate Parmesan over the top."
-    ]
+    ],
+    "source": "me"
 }

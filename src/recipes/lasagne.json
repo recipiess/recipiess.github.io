@@ -4,6 +4,13 @@
     "dish": "dinner",
     "time": 120,
     "servings": 6,
+    "prepTime": 40,
+    "difficulty": "Intermediate",
+    "tags": [
+        "Family favourite",
+        "Freezer friendly"
+    ],
+    "added": "2026-09-20",
     "description": "A rich, comforting homemade lasagne.",
     "colour": "strawberry",
     "ingredients": [
@@ -26,5 +33,6 @@
         "Layer lasagne sheets, meat sauce, and bechamel in a baking dish.",
         "Repeat layers and finish with mozzarella on top.",
         "Bake for 30-40 minutes until golden and bubbly."
-    ]
+    ],
+    "source": "https://www.bbcgoodfood.com/recipes/classic-lasagne-0"
 }
